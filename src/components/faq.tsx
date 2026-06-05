@@ -1,0 +1,15 @@
+import type { FAQ as FAQType } from "@/types";
+import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
+
+export function FAQ({ items }: { items: FAQType[] }) {
+  return (
+    <Accordion type="single" collapsible className="mx-auto max-w-3xl">
+      {items.map((item, index) => (
+        <AccordionItem key={item.question} value={`item-${index}`}>
+          <AccordionTrigger>{item.question}</AccordionTrigger>
+          <AccordionContent>{item.answer}</AccordionContent>
+        </AccordionItem>
+      ))}
+    </Accordion>
+  );
+}

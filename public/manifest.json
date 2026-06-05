@@ -1,0 +1,16 @@
+{
+  "name": "BD Architects",
+  "short_name": "BD Architects",
+  "description": "Premium architecture, interiors, construction management, and turnkey design-build studio.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fbfaf7",
+  "theme_color": "#111111",
+  "icons": [
+    {
+      "src": "/logos/bd-architects-logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

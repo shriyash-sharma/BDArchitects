@@ -1,36 +1,64 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# BD Architects
 
-## Getting Started
+Production-ready website for BD Architects built with Next.js 15 App Router, TypeScript, Tailwind CSS, Shadcn-style UI primitives, Framer Motion, MDX, React Hook Form, Zod, and enterprise SEO utilities.
 
-First, run the development server:
+## Stack
+
+- Next.js 15 App Router with Server Components by default
+- TypeScript strict mode
+- Tailwind CSS v4
+- Shadcn UI-compatible component structure in `src/components/ui`
+- Framer Motion for subtle client-side reveal animations
+- React Hook Form and Zod for lead forms
+- MDX blog content in `src/content/blog`
+- Dynamic metadata, Open Graph, Twitter Cards, JSON-LD, sitemap, robots, manifest, and browserconfig
+
+## Local Development
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open `http://localhost:3000`.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Production Checks
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run lint
+npm run typecheck
+npm run build
+```
 
-## Learn More
+`npm run build` also runs `next-sitemap` through `postbuild` and writes static sitemap/robots files to `public` for deployments that prefer generated files.
 
-To learn more about Next.js, take a look at the following resources:
+## Replaceable Content
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- Company/contact settings: `src/data/site.ts`
+- Services: `src/data/services.ts`
+- Projects: `src/data/projects.ts`
+- Testimonials, FAQs, team, timeline, local SEO pages: `src/data/content.ts`
+- Blog posts: `src/content/blog/*.mdx`
+- Placeholder images: `public/images`
+- Placeholder logos: `public/logos`
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+The placeholder assets and copy are intentionally centralized so final photography, logos, awards, addresses, analytics IDs, and service copy can be replaced without changing page architecture.
 
-## Deploy on Vercel
+## Environment Variables
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Create `.env.local` from `.env.example`:
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```bash
+NEXT_PUBLIC_SITE_URL=https://www.bdarchitects.example
+NEXT_PUBLIC_GA_MEASUREMENT_ID=G-XXXXXXXXXX
+NEXT_PUBLIC_GTM_ID=GTM-XXXXXXX
+```
+
+Analytics scripts render only when IDs are provided.
+
+## Vercel Deployment
+
+1. Import the repository into Vercel.
+2. Set the environment variables above.
+3. Use the default Next.js build command: `npm run build`.
+4. After the final domain is connected, update `NEXT_PUBLIC_SITE_URL` for canonical URLs, structured data, sitemap, and robots.

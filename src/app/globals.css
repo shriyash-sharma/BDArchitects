@@ -1,8 +1,17 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #fbfaf7;
+  --foreground: #111111;
+  --muted: #f1eee8;
+  --ring: #b99b6b;
+}
+
+.dark {
+  --background: #080808;
+  --foreground: #f8f6f0;
+  --muted: #171717;
+  --ring: #d0b887;
 }
 
 @theme inline {
@@ -12,15 +21,62 @@
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
+  min-height: 100vh;
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+}
+
+a,
+button {
+  text-underline-offset: 4px;
+}
+
+::selection {
+  background: #b99b6b;
+  color: #111111;
+}
+
+.container-px {
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+@media (min-width: 640px) {
+  .container-px {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .container-px {
+    padding-left: 2rem;
+    padding-right: 2rem;
+  }
+}
+
+.prose-bd h2 {
+  margin-top: 2rem;
+  font-size: 1.75rem;
+  font-weight: 650;
+  line-height: 1.2;
+}
+
+.prose-bd p {
+  margin-top: 1rem;
+  color: rgb(82 82 82);
+  line-height: 1.85;
+}
+
+.dark .prose-bd p {
+  color: rgb(163 163 163);
 }
