@@ -4,10 +4,12 @@ export const siteConfig = {
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.bdarchitects.example",
   description:
     "BD Architects is a premium architecture, interior design, construction management, and turnkey design-build firm.",
-  address: "Studio 14, Design Avenue, Central Business District, Your City 000000",
+  address: "103, Shanti Height Block-C, Krishna Avenue, Limbodi, Indore 452020",
   email: "hello@bdarchitects.example",
   phone: "+91 97545 55880",
-  whatsapp: "https://wa.me/919754555880",
+  whatsappNumber: "919754555880",
+  whatsapp:
+    "https://wa.me/919754555880?text=Hello%20BD%20Architects%2C%20I%20would%20like%20to%20discuss%20a%20project%20consultation.",
   socials: {
     instagram: "https://instagram.com/bdarchitects",
     linkedin: "https://linkedin.com/company/bdarchitects",

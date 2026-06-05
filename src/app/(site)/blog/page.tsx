@@ -25,7 +25,7 @@ export default function BlogPage() {
           <div className="grid gap-8 lg:grid-cols-[1fr_360px]">
             <div>
               <p className="text-sm font-semibold uppercase tracking-[0.2em] text-neutral-500">Journal</p>
-              <h1 className="mt-5 text-5xl font-semibold tracking-normal">Architecture, interiors, and construction notes.</h1>
+              <h1 className="mt-5 text-4xl font-semibold leading-tight tracking-normal sm:text-5xl">Architecture, interiors, and construction notes.</h1>
             </div>
             <Newsletter />
           </div>

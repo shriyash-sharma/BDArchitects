@@ -43,12 +43,12 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
       <article className="py-16">
         <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
           <Badge>{post.category}</Badge>
-          <h1 className="mt-5 text-5xl font-semibold tracking-normal">{post.title}</h1>
+          <h1 className="mt-5 text-4xl font-semibold leading-tight tracking-normal sm:text-5xl">{post.title}</h1>
           <p className="mt-5 text-lg leading-8 text-neutral-600 dark:text-neutral-400">{post.description}</p>
           <p className="mt-5 text-sm text-neutral-500">{formatDate(post.date)} · {post.readingTime} · {post.author}</p>
           <div className="mt-8 flex flex-wrap gap-2">{post.tags.map((tag) => <Badge key={tag}>{tag}</Badge>)}</div>
         </div>
-        <div className="mx-auto mt-10 max-w-6xl px-4 sm:px-6 lg:px-8"><div className="relative aspect-[16/9] overflow-hidden rounded-lg bg-neutral-100 dark:bg-neutral-900"><Image src={post.image} alt={`${post.title} blog hero placeholder image`} fill priority className="object-cover" sizes="100vw" /></div></div>
+        <div className="mx-auto mt-10 max-w-6xl px-4 sm:px-6 lg:px-8"><div className="relative aspect-[16/9] overflow-hidden rounded-lg bg-neutral-100 dark:bg-neutral-900"><Image src={post.image} alt={`${post.title} architecture article hero image`} fill priority className="object-cover" sizes="100vw" /></div></div>
         <div className="mx-auto mt-12 grid max-w-6xl gap-10 px-4 sm:px-6 lg:grid-cols-[240px_1fr] lg:px-8">
           <aside className="hidden lg:block"><div className="sticky top-28 rounded-lg border border-neutral-200 p-5 dark:border-neutral-800"><h2 className="text-sm font-semibold uppercase tracking-[0.18em] text-neutral-500">Table of Contents</h2><ol className="mt-4 grid gap-3 text-sm text-neutral-600 dark:text-neutral-400">{headings.map((heading) => <li key={heading}>{heading}</li>)}</ol></div></aside>
           <div className="prose-bd max-w-none"><MDXRemote source={post.content} /></div>

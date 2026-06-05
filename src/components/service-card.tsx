@@ -8,7 +8,7 @@ export function ServiceCard({ service }: { service: Service }) {
   return (
     <Card className="group overflow-hidden">
       <div className="relative aspect-[4/3] overflow-hidden bg-neutral-100 dark:bg-neutral-900">
-        <Image src={service.heroImage} alt={`${service.title} placeholder architectural image`} fill className="object-cover transition duration-500 group-hover:scale-105" sizes="(min-width: 1024px) 33vw, 100vw" />
+        <Image src={service.heroImage} alt={`${service.title} architecture and design service image`} fill className="object-cover transition duration-500 group-hover:scale-105" sizes="(min-width: 1024px) 33vw, 100vw" />
       </div>
       <CardHeader>
         <p className="text-xs font-semibold uppercase tracking-[0.18em] text-neutral-500">{service.eyebrow}</p>

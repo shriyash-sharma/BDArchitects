@@ -15,6 +15,7 @@ import { Testimonials } from "@/components/testimonials";
 import { Button } from "@/components/ui/button";
 import { faqs } from "@/data/content";
 import { processSteps } from "@/data/site";
+import { siteImages } from "@/data/images";
 import { projects } from "@/data/projects";
 import { services } from "@/data/services";
 import { getAllBlogPosts } from "@/lib/blog";
@@ -32,14 +33,14 @@ export default function HomePage() {
   return (
     <>
       <JsonLd data={[faqJsonLd(faqs), breadcrumbJsonLd([{ name: "Home", href: "/" }])]} />
-      <section className="relative min-h-[calc(100vh-5rem)] overflow-hidden bg-neutral-950 text-white">
-        <Image src="/images/hero-studio.svg" alt="BD Architects premium studio placeholder architectural hero image" fill priority className="object-cover opacity-70" sizes="100vw" />
+      <section className="relative min-h-[calc(100svh-4rem)] overflow-hidden bg-neutral-950 text-white sm:min-h-[calc(100vh-5rem)]">
+        <Image src={siteImages.hero} alt="Modern luxury residence designed with clean architectural lines" fill priority className="object-cover opacity-70" sizes="100vw" />
         <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/35 to-transparent" />
-        <div className="relative mx-auto flex min-h-[calc(100vh-5rem)] max-w-7xl items-center px-4 py-20 sm:px-6 lg:px-8">
+        <div className="relative mx-auto flex min-h-[calc(100svh-4rem)] max-w-7xl items-center px-4 py-16 sm:min-h-[calc(100vh-5rem)] sm:px-6 sm:py-20 lg:px-8">
           <MotionFade>
             <div className="max-w-3xl">
               <p className="text-sm font-semibold uppercase tracking-[0.24em] text-neutral-300">Architecture · Interiors · Construction Management</p>
-              <h1 className="mt-6 text-5xl font-semibold leading-[1.02] tracking-normal sm:text-7xl">BD Architects</h1>
+              <h1 className="mt-6 text-4xl font-semibold leading-[1.05] tracking-normal sm:text-6xl lg:text-7xl">BD Architects</h1>
               <p className="mt-6 max-w-2xl text-lg leading-8 text-neutral-200">A premium design-build studio crafting elegant homes, commercial spaces, interiors, landscapes, and construction experiences with clarity from first brief to handover.</p>
               <div className="mt-8 flex flex-col gap-3 sm:flex-row">
                 <Button asChild size="lg"><Link href="/contact">Book Consultation <ArrowRight className="size-4" aria-hidden="true" /></Link></Button>

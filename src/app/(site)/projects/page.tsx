@@ -21,7 +21,7 @@ export default function ProjectsPage() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl">
             <p className="text-sm font-semibold uppercase tracking-[0.2em] text-neutral-500">Portfolio</p>
-            <h1 className="mt-5 text-5xl font-semibold tracking-normal">Residential, commercial, interior, landscape, renovation, and turnkey work.</h1>
+            <h1 className="mt-5 text-4xl font-semibold leading-tight tracking-normal sm:text-5xl">Residential, commercial, interior, landscape, renovation, and turnkey work.</h1>
           </div>
           <div className="mt-8 flex flex-wrap gap-2">{projectCategories.map((category) => <Badge key={category}>{category}</Badge>)}</div>
           <div className="mt-12 grid gap-10 md:grid-cols-2 lg:grid-cols-3">{projects.map((project) => <ProjectCard key={project.slug} project={project} />)}</div>

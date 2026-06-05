@@ -9,7 +9,7 @@ export function BlogCard({ post }: { post: BlogPost }) {
     <article className="group">
       <Link href={`/blog/${post.slug}`} aria-label={`Read ${post.title}`}>
         <div className="relative aspect-[16/10] overflow-hidden rounded-lg bg-neutral-100 dark:bg-neutral-900">
-          <Image src={post.image} alt={`${post.title} architecture blog placeholder image`} fill className="object-cover transition duration-500 group-hover:scale-105" sizes="(min-width: 1024px) 33vw, 100vw" />
+          <Image src={post.image} alt={`${post.title} architecture blog feature image`} fill className="object-cover transition duration-500 group-hover:scale-105" sizes="(min-width: 1024px) 33vw, 100vw" />
         </div>
         <div className="mt-5">
           <Badge>{post.category}</Badge>

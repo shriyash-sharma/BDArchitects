@@ -20,7 +20,7 @@ export default function ServicesPage() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-3xl text-center">
             <p className="text-sm font-semibold uppercase tracking-[0.2em] text-neutral-500">Services</p>
-            <h1 className="mt-5 text-5xl font-semibold tracking-normal">Architecture, interiors, approvals, and turnkey delivery.</h1>
+            <h1 className="mt-5 text-4xl font-semibold leading-tight tracking-normal sm:text-5xl">Architecture, interiors, approvals, and turnkey delivery.</h1>
             <p className="mt-6 leading-8 text-neutral-600 dark:text-neutral-400">Each service page is statically generated with its own metadata, structured data, FAQs, related projects, and conversion CTA.</p>
           </div>
           <div className="mt-14 grid gap-6 md:grid-cols-2 lg:grid-cols-3">

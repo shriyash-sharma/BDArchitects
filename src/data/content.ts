@@ -1,4 +1,5 @@
 import type { FAQ, LocalPage, TeamMember, Testimonial } from "@/types";
+import { teamImages } from "@/data/images";
 
 export const faqs: FAQ[] = [
   {
@@ -17,9 +18,9 @@ export const faqs: FAQ[] = [
       "The team aligns design decisions with budget checkpoints, material specifications, vendor inputs, and phased scope signoffs before execution.",
   },
   {
-    question: "Can placeholder images and content be replaced later?",
+    question: "Can images and content be replaced later?",
     answer:
-      "Yes. The project stores replaceable placeholder assets in public/images and public/logos, while copy and structured content live in src/data and src/content.",
+      "Yes. Image URLs, copy, structured content, and replaceable brand assets are centralized in src/data, src/content, public/images, and public/logos.",
   },
 ];
 
@@ -52,19 +53,19 @@ export const team: TeamMember[] = [
     name: "Bhavya Desai",
     role: "Principal Architect",
     bio: "Leads concept strategy, spatial planning, and client design reviews across residential and commercial projects.",
-    image: "/images/team-principal.svg",
+    image: teamImages.principal,
   },
   {
     name: "Devika Rao",
     role: "Interior Design Lead",
     bio: "Shapes material palettes, furniture systems, lighting moods, and styling direction for premium interiors.",
-    image: "/images/team-interior.svg",
+    image: teamImages.interiorLead,
   },
   {
     name: "Arjun Menon",
     role: "Construction Manager",
     bio: "Coordinates vendors, site milestones, quality checks, and handover documentation for design-build work.",
-    image: "/images/team-construction.svg",
+    image: teamImages.constructionManager,
   },
 ];
 

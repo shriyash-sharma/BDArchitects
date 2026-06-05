@@ -8,7 +8,7 @@ export function ProjectCard({ project }: { project: Project }) {
     <Link href={`/projects/${project.slug}`} className="group block" aria-label={`View ${project.title} project`}>
       <article>
         <div className="relative aspect-[4/3] overflow-hidden rounded-lg bg-neutral-100 dark:bg-neutral-900">
-          <Image src={project.image} alt={`${project.title} ${project.category.toLowerCase()} project placeholder photo`} fill className="object-cover transition duration-500 group-hover:scale-105" sizes="(min-width: 1024px) 33vw, 100vw" />
+          <Image src={project.image} alt={`${project.title} ${project.category.toLowerCase()} architecture project photo`} fill className="object-cover transition duration-500 group-hover:scale-105" sizes="(min-width: 1024px) 33vw, 100vw" />
         </div>
         <div className="mt-5 flex flex-wrap items-start justify-between gap-4">
           <div>

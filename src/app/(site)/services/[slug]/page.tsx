@@ -41,10 +41,10 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
         <div className="mx-auto grid max-w-7xl gap-12 px-4 sm:px-6 lg:grid-cols-2 lg:px-8">
           <div>
             <p className="text-sm font-semibold uppercase tracking-[0.2em] text-neutral-500">{service.eyebrow}</p>
-            <h1 className="mt-5 text-5xl font-semibold tracking-normal">{service.title}</h1>
+            <h1 className="mt-5 text-4xl font-semibold leading-tight tracking-normal sm:text-5xl">{service.title}</h1>
             <p className="mt-6 text-lg leading-8 text-neutral-600 dark:text-neutral-400">{service.description}</p>
           </div>
-          <div className="relative aspect-[4/3] overflow-hidden rounded-lg bg-neutral-100 dark:bg-neutral-900"><Image src={service.heroImage} alt={`${service.title} service page placeholder image`} fill className="object-cover" sizes="(min-width: 1024px) 50vw, 100vw" priority /></div>
+          <div className="relative aspect-[4/3] overflow-hidden rounded-lg bg-neutral-100 dark:bg-neutral-900"><Image src={service.heroImage} alt={`${service.title} architecture service feature image`} fill className="object-cover" sizes="(min-width: 1024px) 50vw, 100vw" priority /></div>
         </div>
       </section>
       <section className="bg-neutral-100 py-16 dark:bg-neutral-900"><div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8"><SectionHeading eyebrow="Benefits" title="What clients gain" /><div className="mt-10 grid gap-4 md:grid-cols-4">{service.benefits.map((benefit) => <div key={benefit} className="rounded-lg bg-white p-5 dark:bg-neutral-950">{benefit}</div>)}</div></div></section>
