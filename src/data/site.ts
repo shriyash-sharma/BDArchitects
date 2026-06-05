@@ -6,8 +6,8 @@ export const siteConfig = {
     "BD Architects is a premium architecture, interior design, construction management, and turnkey design-build firm.",
   address: "Studio 14, Design Avenue, Central Business District, Your City 000000",
   email: "hello@bdarchitects.example",
-  phone: "+91 98765 43210",
-  whatsapp: "https://wa.me/919876543210",
+  phone: "+91 97545 55880",
+  whatsapp: "https://wa.me/919754555880",
   socials: {
     instagram: "https://instagram.com/bdarchitects",
     linkedin: "https://linkedin.com/company/bdarchitects",
