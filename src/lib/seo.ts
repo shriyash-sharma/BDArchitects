@@ -18,7 +18,7 @@ export function generatePageMetadata({
   title,
   description,
   path = "/",
-  image = "/images/og-bd-architects.svg",
+  image = "/images/og-bhavya-drishti-architects.svg",
   keywords = [],
   type = "website",
   publishedTime,
