@@ -3,7 +3,7 @@ import { serviceImages } from "@/data/images";
 
 const commonFaqs = [
   {
-    question: "How early should we involve BD Architects?",
+    question: "How early should we involve Bhavya Drishti Architects?",
     answer:
       "The strongest outcomes begin before a plot is purchased, leased, or renovated. Early involvement lets the team validate feasibility, approvals, budget, and design direction before major commitments are made.",
   },
@@ -21,7 +21,7 @@ export const services: Service[] = [
     eyebrow: "Concept to construction drawings",
     summary: "Context-led architecture for homes, workplaces, hospitality spaces, and mixed-use buildings.",
     description:
-      "BD Architects develops architectural concepts, planning drawings, facade direction, technical documentation, and build-ready design packages that balance beauty, constructability, approvals, and long-term performance.",
+      "Bhavya Drishti Architects develops architectural concepts, planning drawings, facade direction, technical documentation, and build-ready design packages that balance beauty, constructability, approvals, and long-term performance.",
     heroImage: serviceImages.architectural,
     benefits: ["Site-responsive planning", "Approval-aware documentation", "Cost-conscious material strategy", "Integrated structural and MEP coordination"],
     process: ["Site study", "Concept design", "Design development", "Technical drawings", "Construction support"],
@@ -81,7 +81,7 @@ export const services: Service[] = [
     eyebrow: "Design intent protected on site",
     summary: "Planning, coordination, quality checks, and reporting for smoother construction delivery.",
     description:
-      "BD Architects supports procurement, contractor coordination, site review, quality control, schedule tracking, and design clarification throughout construction.",
+      "Bhavya Drishti Architects supports procurement, contractor coordination, site review, quality control, schedule tracking, and design clarification throughout construction.",
     heroImage: serviceImages.construction,
     benefits: ["Transparent milestones", "Quality inspection cadence", "Vendor coordination", "Cost and timeline visibility"],
     process: ["Execution plan", "Vendor alignment", "Site monitoring", "Quality reporting", "Snag closure"],

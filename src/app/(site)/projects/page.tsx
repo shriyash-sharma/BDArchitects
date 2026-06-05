@@ -7,8 +7,8 @@ import { projectCategories, projects } from "@/data/projects";
 import { breadcrumbJsonLd, generatePageMetadata } from "@/lib/seo";
 
 export const metadata = generatePageMetadata({
-  title: "Architecture Portfolio | BD Architects Projects",
-  description: "Explore BD Architects portfolio across residential, commercial, interiors, landscape, renovation, and turnkey categories.",
+  title: "Architecture Portfolio | Bhavya Drishti Architects Projects",
+  description: "Explore Bhavya Drishti Architects portfolio across residential, commercial, interiors, landscape, renovation, and turnkey categories.",
   path: "/projects",
 });
 

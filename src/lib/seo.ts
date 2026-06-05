@@ -31,7 +31,7 @@ export function generatePageMetadata({
     title,
     description,
     keywords: [
-      "BD Architects",
+      "Bhavya Drishti Architects",
       "architectural design",
       "interior design",
       "construction management",
@@ -66,7 +66,7 @@ export function localBusinessJsonLd() {
     name: siteConfig.name,
     legalName: siteConfig.legalName,
     url: siteConfig.url,
-    image: absoluteUrl("/logos/bd-architects-logo.svg"),
+    image: absoluteUrl("/logos/BD_Architects_Logo.svg"),
     description: siteConfig.description,
     telephone: siteConfig.phone,
     email: siteConfig.email,
@@ -131,7 +131,7 @@ export function articleJsonLd(input: {
     publisher: {
       "@type": "Organization",
       name: siteConfig.name,
-      logo: { "@type": "ImageObject", url: absoluteUrl("/logos/bd-architects-logo.svg") },
+      logo: { "@type": "ImageObject", url: absoluteUrl("/logos/BD_Architects_Logo.svg") },
     },
     mainEntityOfPage: absoluteUrl(input.path),
   };

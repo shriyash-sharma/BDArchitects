@@ -22,7 +22,7 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   ...generatePageMetadata({
-    title: "BD Architects | Architecture, Interiors & Turnkey Design-Build",
+    title: "Bhavya Drishti Architects | Architecture, Interiors & Turnkey Design-Build",
     description: siteConfig.description,
     path: "/",
   }),
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
   manifest: "/manifest.json",
   icons: {
     icon: "/favicon.ico",
-    apple: "/logos/bd-architects-logo.svg",
+    apple: "/logos/BD_Architects_Logo.svg",
   },
 };
 

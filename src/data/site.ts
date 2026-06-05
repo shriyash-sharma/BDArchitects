@@ -1,19 +1,19 @@
 export const siteConfig = {
-  name: "BD Architects",
-  legalName: "BD Architects Design & Build Studio",
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.bdarchitects.example",
+  name: "Bhavya Drishti Architects",
+  legalName: "Bhavya Drishti Architects Design & Build Studio",
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.bhavyadrishtiarchitects.example",
   description:
-    "BD Architects is a premium architecture, interior design, construction management, and turnkey design-build firm.",
+    "Bhavya Drishti Architects is a premium architecture, interior design, construction management, and turnkey design-build firm.",
   address: "103, Shanti Height Block-C, Krishna Avenue, Limbodi, Indore 452020",
-  email: "hello@bdarchitects.example",
+  email: "hello@bhavyadrishtiarchitects.example",
   phone: "+91 97545 55880",
   whatsappNumber: "919754555880",
   whatsapp:
-    "https://wa.me/919754555880?text=Hello%20BD%20Architects%2C%20I%20would%20like%20to%20discuss%20a%20project%20consultation.",
+    "https://wa.me/919754555880?text=Hello%20Bhavya%20Drishti%20Architects%2C%20I%20would%20like%20to%20discuss%20a%20project%20consultation.",
   socials: {
-    instagram: "https://instagram.com/bdarchitects",
-    linkedin: "https://linkedin.com/company/bdarchitects",
-    facebook: "https://facebook.com/bdarchitects",
+    instagram: "https://instagram.com/bhavyadrishtiarchitects",
+    linkedin: "https://linkedin.com/company/bhavyadrishtiarchitects",
+    facebook: "https://facebook.com/bhavyadrishtiarchitects",
   },
   navigation: [
     { label: "Home", href: "/" },

@@ -19,7 +19,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const post = getBlogPost(slug);
   if (!post) return {};
   return generatePageMetadata({
-    title: `${post.title} | BD Architects Blog`,
+    title: `${post.title} | Bhavya Drishti Architects Blog`,
     description: post.description,
     path: `/blog/${post.slug}`,
     image: post.image,
@@ -53,7 +53,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
           <aside className="hidden lg:block"><div className="sticky top-28 rounded-lg border border-neutral-200 p-5 dark:border-neutral-800"><h2 className="text-sm font-semibold uppercase tracking-[0.18em] text-neutral-500">Table of Contents</h2><ol className="mt-4 grid gap-3 text-sm text-neutral-600 dark:text-neutral-400">{headings.map((heading) => <li key={heading}>{heading}</li>)}</ol></div></aside>
           <div className="prose-bd max-w-none"><MDXRemote source={post.content} /></div>
         </div>
-        <div className="mx-auto mt-12 max-w-4xl px-4 sm:px-6 lg:px-8"><section className="rounded-lg border border-neutral-200 p-6 dark:border-neutral-800"><h2 className="text-2xl font-semibold">Author</h2><p className="mt-3 leading-7 text-neutral-600 dark:text-neutral-400">{post.author} writes practical notes on architecture, interiors, approvals, and design-build delivery for BD Architects.</p></section></div>
+        <div className="mx-auto mt-12 max-w-4xl px-4 sm:px-6 lg:px-8"><section className="rounded-lg border border-neutral-200 p-6 dark:border-neutral-800"><h2 className="text-2xl font-semibold">Author</h2><p className="mt-3 leading-7 text-neutral-600 dark:text-neutral-400">{post.author} writes practical notes on architecture, interiors, approvals, and design-build delivery for Bhavya Drishti Architects.</p></section></div>
       </article>
       {related.length ? <section className="bg-neutral-100 py-16 dark:bg-neutral-900"><div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8"><h2 className="text-3xl font-semibold">Related posts</h2><div className="mt-8 grid gap-8 md:grid-cols-3">{related.map((item) => <BlogCard key={item.slug} post={item} />)}</div></div></section> : null}
       <CTA />

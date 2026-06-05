@@ -1,6 +1,6 @@
-# BD Architects
+# Bhavya Drishti Architects
 
-Production-ready website for BD Architects built with Next.js 15 App Router, TypeScript, Tailwind CSS, Shadcn-style UI primitives, Framer Motion, MDX, React Hook Form, Zod, and enterprise SEO utilities.
+Production-ready website for Bhavya Drishti Architects built with Next.js 15 App Router, TypeScript, Tailwind CSS, Shadcn-style UI primitives, Framer Motion, MDX, React Hook Form, Zod, and enterprise SEO utilities.
 
 ## Stack
 
@@ -49,7 +49,7 @@ The placeholder assets and copy are intentionally centralized so final photograp
 Create `.env.local` from `.env.example`:
 
 ```bash
-NEXT_PUBLIC_SITE_URL=https://www.bdarchitects.example
+NEXT_PUBLIC_SITE_URL=https://www.bhavyadrishtiarchitects.example
 NEXT_PUBLIC_GA_MEASUREMENT_ID=G-XXXXXXXXXX
 NEXT_PUBLIC_GTM_ID=GTM-XXXXXXX
 ```

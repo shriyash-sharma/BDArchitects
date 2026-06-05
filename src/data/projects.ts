@@ -13,7 +13,7 @@ export const projects: Project[] = [
     image: projectImages.courtyardHouse,
     gallery: [projectImages.courtyardHouse, projectImages.urbanVilla, projectImages.interiorLoft],
     summary: "A light-filled family residence arranged around a shaded central court.",
-    overview: "This placeholder project demonstrates how BD Architects can present residential work with a clear narrative, image gallery, scope, and delivery story.",
+    overview: "This placeholder project demonstrates how Bhavya Drishti Architects can present residential work with a clear narrative, image gallery, scope, and delivery story.",
     scope: ["Architectural design", "Interior concept", "Landscape courtyard", "Construction documentation"],
     challenges: ["Deep plot with limited street frontage", "Need for privacy without losing daylight", "Complex family zoning"],
     solutions: ["Central courtyard for light and air", "Layered thresholds from street to home", "Split public and private wings"],

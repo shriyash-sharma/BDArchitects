@@ -22,8 +22,8 @@ import { getAllBlogPosts } from "@/lib/blog";
 import { breadcrumbJsonLd, faqJsonLd, generatePageMetadata } from "@/lib/seo";
 
 export const metadata = generatePageMetadata({
-  title: "BD Architects | Premium Architecture, Interiors & Turnkey Design-Build",
-  description: "Premium architecture studio website for BD Architects with design, interiors, construction management, local SEO, projects, blog, and lead generation.",
+  title: "Bhavya Drishti Architects | Premium Architecture, Interiors & Turnkey Design-Build",
+  description: "Premium architecture studio website for Bhavya Drishti Architects with design, interiors, construction management, local SEO, projects, blog, and lead generation.",
   path: "/",
 });
 
@@ -40,7 +40,7 @@ export default function HomePage() {
           <MotionFade>
             <div className="max-w-3xl">
               <p className="text-sm font-semibold uppercase tracking-[0.24em] text-neutral-300">Architecture · Interiors · Construction Management</p>
-              <h1 className="mt-6 text-4xl font-semibold leading-[1.05] tracking-normal sm:text-6xl lg:text-7xl">BD Architects</h1>
+              <h1 className="mt-6 text-4xl font-semibold leading-[1.05] tracking-normal sm:text-6xl lg:text-7xl">Bhavya Drishti Architects</h1>
               <p className="mt-6 max-w-2xl text-lg leading-8 text-neutral-200">A premium design-build studio crafting elegant homes, commercial spaces, interiors, landscapes, and construction experiences with clarity from first brief to handover.</p>
               <div className="mt-8 flex flex-col gap-3 sm:flex-row">
                 <Button asChild size="lg"><Link href="/contact">Book Consultation <ArrowRight className="size-4" aria-hidden="true" /></Link></Button>
@@ -74,7 +74,7 @@ export default function HomePage() {
           <div>
             <p className="text-sm font-semibold uppercase tracking-[0.2em] text-neutral-500">Why Choose Us</p>
             <h2 className="mt-5 text-4xl font-semibold tracking-normal">Design confidence with delivery discipline</h2>
-            <p className="mt-5 leading-8 text-neutral-600 dark:text-neutral-400">BD Architects combines architectural restraint, interior detail, site coordination, approvals awareness, and cost visibility in a single scalable workflow.</p>
+            <p className="mt-5 leading-8 text-neutral-600 dark:text-neutral-400">Bhavya Drishti Architects combines architectural restraint, interior detail, site coordination, approvals awareness, and cost visibility in a single scalable workflow.</p>
           </div>
           <div className="grid gap-4">
             {["Single accountable design team", "Approval-aware planning and documentation", "Refined material and lighting direction", "Transparent construction milestones"].map((item) => (

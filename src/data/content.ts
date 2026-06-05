@@ -10,7 +10,7 @@ export const faqs: FAQ[] = [
   {
     question: "Do you handle both architecture and interiors?",
     answer:
-      "Yes. BD Architects can deliver architecture, interiors, construction management, visualization, and turnkey design-build services as separate or integrated scopes.",
+      "Yes. Bhavya Drishti Architects can deliver architecture, interiors, construction management, visualization, and turnkey design-build services as separate or integrated scopes.",
   },
   {
     question: "How do you control project cost?",
@@ -27,7 +27,7 @@ export const faqs: FAQ[] = [
 export const testimonials: Testimonial[] = [
   {
     quote:
-      "BD Architects gave our home a calm, practical plan and managed the details with rare clarity. The process felt premium without becoming intimidating.",
+      "Bhavya Drishti Architects gave our home a calm, practical plan and managed the details with rare clarity. The process felt premium without becoming intimidating.",
     name: "Ananya Mehta",
     role: "Homeowner",
     project: "Courtyard House",
@@ -73,7 +73,7 @@ export const timeline = [
   { year: "2012", event: "Studio practice begins with residential renovation and planning assignments." },
   { year: "2016", event: "Expanded into commercial interiors, visualization, and execution coordination." },
   { year: "2021", event: "Introduced integrated construction management for premium homes and offices." },
-  { year: "2026", event: "BD Architects launches a scalable digital platform for leads, projects, and editorial content." },
+  { year: "2026", event: "Bhavya Drishti Architects launches a scalable digital platform for leads, projects, and editorial content." },
 ];
 
 export const certifications = [

@@ -19,7 +19,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const service = getService(slug);
   if (!service) return {};
   return generatePageMetadata({
-    title: `${service.title} | BD Architects`,
+    title: `${service.title} | Bhavya Drishti Architects`,
     description: service.summary,
     path: `/services/${service.slug}`,
     image: service.heroImage,

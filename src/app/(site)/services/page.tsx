@@ -6,8 +6,8 @@ import { services } from "@/data/services";
 import { breadcrumbJsonLd, generatePageMetadata } from "@/lib/seo";
 
 export const metadata = generatePageMetadata({
-  title: "Architecture & Interior Design Services | BD Architects",
-  description: "Explore BD Architects services including architectural design, residential design, commercial design, interiors, visualization, approvals, renovation, landscape, and turnkey design-build.",
+  title: "Architecture & Interior Design Services | Bhavya Drishti Architects",
+  description: "Explore Bhavya Drishti Architects services including architectural design, residential design, commercial design, interiors, visualization, approvals, renovation, landscape, and turnkey design-build.",
   path: "/services",
 });
 

@@ -17,7 +17,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const project = getProject(slug);
   if (!project) return {};
   return generatePageMetadata({
-    title: `${project.title} | ${project.category} Project | BD Architects`,
+    title: `${project.title} | ${project.category} Project | Bhavya Drishti Architects`,
     description: project.summary,
     path: `/projects/${project.slug}`,
     image: project.image,

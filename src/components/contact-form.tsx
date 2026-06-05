@@ -38,7 +38,7 @@ export function ContactForm({ title = "Start a Project Conversation" }: { title?
 
   function onSubmit(data: LeadForm) {
     const message = [
-      "Hello BD Architects, I submitted an enquiry from the website.",
+      "Hello Bhavya Drishti Architects, I submitted an enquiry from the website.",
       "",
       `Name: ${data.name}`,
       `Email: ${data.email}`,

@@ -1,6 +1,6 @@
 {
-  "name": "BD Architects",
-  "short_name": "BD Architects",
+  "name": "Bhavya Drishti Architects",
+  "short_name": "Bhavya Drishti Architects",
   "description": "Premium architecture, interiors, construction management, and turnkey design-build studio.",
   "start_url": "/",
   "display": "standalone",
@@ -8,7 +8,7 @@
   "theme_color": "#111111",
   "icons": [
     {
-      "src": "/logos/bd-architects-logo.svg",
+      "src": "/logos/BD_Architects_Logo.svg",
       "sizes": "any",
       "type": "image/svg+xml"
     }

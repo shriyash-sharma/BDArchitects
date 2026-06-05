@@ -5,7 +5,7 @@ import { JsonLd } from "@/components/seo/json-ld";
 import { breadcrumbJsonLd, generatePageMetadata } from "@/lib/seo";
 
 export const metadata = generatePageMetadata({
-  title: "Construction Cost Calculator | BD Architects",
+  title: "Construction Cost Calculator | Bhavya Drishti Architects",
   description: "Estimate construction cost, material quantities, and timeline for residential and design-build projects.",
   path: "/calculator",
 });

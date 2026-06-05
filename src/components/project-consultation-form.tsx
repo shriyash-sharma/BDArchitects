@@ -26,7 +26,7 @@ export function ProjectConsultationForm() {
 
   function onSubmit(values: FormValues) {
     const message = [
-      "Hello BD Architects, I would like to request a project consultation from the website.",
+      "Hello Bhavya Drishti Architects, I would like to request a project consultation from the website.",
       "",
       `Plot Area: ${values.plotArea}`,
       `Project Type: ${values.projectType}`,

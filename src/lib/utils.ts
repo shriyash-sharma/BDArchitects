@@ -6,7 +6,7 @@ export function cn(...inputs: ClassValue[]) {
 }
 
 export function absoluteUrl(path = "") {
-  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.bdarchitects.example";
+  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.bhavyadrishtiarchitects.example";
   return `${baseUrl.replace(/\/$/, "")}${path.startsWith("/") ? path : `/${path}`}`;
 }
 

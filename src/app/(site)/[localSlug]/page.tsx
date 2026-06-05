@@ -18,7 +18,7 @@ export async function generateMetadata({ params }: { params: Promise<{ localSlug
   const page = localPages.find((item) => item.slug === localSlug);
   if (!page) return {};
   return generatePageMetadata({
-    title: `${page.title} | BD Architects`,
+    title: `${page.title} | Bhavya Drishti Architects`,
     description: page.description,
     path: `/${page.slug}`,
     keywords: [page.title, page.serviceFocus],

@@ -7,8 +7,8 @@ import { getAllBlogPosts } from "@/lib/blog";
 import { breadcrumbJsonLd, generatePageMetadata } from "@/lib/seo";
 
 export const metadata = generatePageMetadata({
-  title: "Architecture Blog | BD Architects Journal",
-  description: "Architecture, interior design, construction management, approvals, renovation, and turnkey design-build insights from BD Architects.",
+  title: "Architecture Blog | Bhavya Drishti Architects Journal",
+  description: "Architecture, interior design, construction management, approvals, renovation, and turnkey design-build insights from Bhavya Drishti Architects.",
   path: "/blog",
 });
 
