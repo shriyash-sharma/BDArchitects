@@ -33,7 +33,20 @@ export function Footer() {
           </div>
         </div>
       </div>
-      <div className="border-t border-neutral-800 px-4 py-5 text-center text-xs text-neutral-500">© {new Date().getFullYear()} Bhavya Drishti Architects. Placeholder business details are ready to replace.</div>
+      <div className="border-t border-neutral-800 px-4 py-5 text-center text-xs text-neutral-500">
+        <p>© {new Date().getFullYear()} Bhavya Drishti Architects. Placeholder business details are ready to replace.</p>
+        <p className="mt-1">
+          Website by{" "}
+          <a
+            href="https://shriyashsharma.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hover:text-white"
+          >
+            Shriyash Sharma
+          </a>
+        </p>
+      </div>
     </footer>
   );
 }
