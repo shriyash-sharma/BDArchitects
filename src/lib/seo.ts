@@ -73,10 +73,22 @@ export function localBusinessJsonLd() {
     address: {
       "@type": "PostalAddress",
       streetAddress: siteConfig.address,
+      addressLocality: "Indore",
+      addressRegion: "Madhya Pradesh",
       addressCountry: "IN",
     },
+    // Approximate coordinates for Indore, MP — update to the exact studio
+    // location once the final address in src/data/site.ts is confirmed.
+    geo: {
+      "@type": "GeoCoordinates",
+      latitude: 22.7196,
+      longitude: 75.8577,
+    },
     priceRange: "$$$",
-    areaServed: "India",
+    areaServed: {
+      "@type": "City",
+      name: "Indore",
+    },
     sameAs: Object.values(siteConfig.socials),
   };
 
